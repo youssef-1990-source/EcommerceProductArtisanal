@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1jFXd+hchTm+a9LZvWytoCY+heihDaDPB86P+hAomwG9+wlI75XHb4VfHTUvaHaKnnjgANleXbEodvcJNl3LOw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\Downloads\\ProjetApp\\Cours-DotNet\\Preparation_TP\\classe\\EcommerceProductArtisanal\\EcommerceProductArtisanal\\Artisanal.Web\\Artisanal.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\newtonsoft.json\\13.0.2\\newtonsoft.json.13.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
